@@ -26,5 +26,5 @@ dependencies = [
 ]
 
 [project.urls]
-"Homepage" = "https://github.com/your-username/etuCV"
-"Bug Tracker" = "https://github.com/your-username/etuCV/issues"
+"Homepage" = "https://github.com/AvnishChitrigi/etuCV.git"
+"Bug Tracker" = "https://github.com/AvnishChitrigi/etuCV.git/issues"
